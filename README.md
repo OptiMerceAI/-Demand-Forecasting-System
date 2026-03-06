@@ -1,10 +1,12 @@
 Demand Forecasting Project
 
 Project Overview
+
 This project focuses on forecasting product demand using time series analysis. The goal is to identify seasonal patterns, evaluate forecasting models, and improve inventory planning through accurate demand predictions. The analysis highlights the impact of seasonality and holidays on demand and compares simple forecasting methods with advanced models to improve prediction accuracy.
 
 Dataset
 The dataset contains historical demand data including:
+
 Store	
 Date	
 Weekly_Sales	
@@ -15,6 +17,7 @@ CPI
 Unemployment	
 
 The data is used to analyze patterns over time and build forecasting models.
+
 Methodology : The following steps were performed during the analysis:
 
 Data Preprocessing
